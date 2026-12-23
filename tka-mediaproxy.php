@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TKA Media Proxy
  * Description: Intercepts 404 local media asset requests and proxies/mirrors them from the production URL on-demand.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: TKA
  * Text Domain: tka-mediaproxy
  * Requires PHP: 8.2
